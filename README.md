@@ -7,7 +7,7 @@ This project builds a supervised machine learning regression system to predict r
 Residential property valuation is a complex task influenced by many factors. This project aims to accurately predict house prices using machine learning.
 
 ## Project Objectives
-- Implement and compare three regression models: Random Forest, Gradient Boosting, and XGBoost.
+- Implement and compare three regression models: Random Forest, Gradient Boosting , and XGBoost.
 - Develop an Ensemble Voting Regressor to combine the predictions of the base models.
 - Evaluate and compare the performance of base models vs. the ensemble method.
 
